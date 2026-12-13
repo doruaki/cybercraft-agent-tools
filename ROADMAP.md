@@ -3,10 +3,9 @@
 Everything below is **planned**, not built, unless a tool directory says otherwise.
 
 - **planned** — Grok Build port of the folder-queue runner, then a measured comparison on identical job files.
-- **planned** — English version of the mini-agent-harness build prompt.
+- **planned** — Full English version of the mini-agent-harness build prompt (an English summary is included).
 - **planned** — Publish the queue runner code itself after it is extracted and sanitized from the home machine (currently only the build prompt and report hook are here).
 - **planned** — Design-director skill, after review of the copy that lives on another machine.
-- **planned** — Sample case-state files and tests for the checker.
 - **planned** — A sanitized, synthetic-data demo of cross-border e-commerce listing judgment (matching, profit, and telling fetch failure apart from zero results). No client code or data.
 
 ## In development: machine detection instead of AI patrols
