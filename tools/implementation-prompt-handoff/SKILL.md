@@ -10,6 +10,10 @@
 
 - Mark each premise as verified or unverified in your working notes. Rewrite or drop an unverified premise, or turn it into an executor verification step with a stop condition when the executor can check it first.
 
+- Record the vantage point of every existence or reachability check. Name the machine, environment or route the check ran from, because a path that is invisible from a remote workspace may be present on the host that actually holds it.
+
+- Report not visible from here as exactly that, never as unreachable, deleted or broken. Check the canonical host or route before reporting a store, vault or service unavailable, and name the vantage point in the report when the routes disagree.
+
 - Name the exact approval behind any approval premise. Keep adoption, implementation and sending as separate approvals, and never let one stand in for another.
 
 ## Package one deliverable prompt
@@ -26,6 +30,12 @@
 
 - Show the exact prompt text and get the user's explicit approval before you place it anywhere that placement itself authorizes execution. Place only the approved text, and treat any later wording change as a new approval.
 
+- Scope each stop condition to the surface where its risk can actually occur. Distinguish remote or cloud execution from the user's own device, and media playback from a non-media page, before making a precondition blocking.
+
+- Check that the executor can actually verify a precondition before you issue it as a gate. When no means of confirmation exists, choose a route that removes the risk or ask the user for a scoped exception once before delegating, instead of issuing an impossible gate.
+
+- Never retry the same impossible precondition across alternative executors or browsers. Report the block once, name the exact scope of the exception that would unblock it, and keep the user's standing rule intact outside that scope.
+
 ## Read back the result, not the success signal
 
 - Treat an exit code, a succeeded job status or a zero return value as a signal to check, never as the outcome itself.
@@ -38,6 +48,11 @@
 
 - Report the result as done, partial or not done. Say what you verified on the real artifact, what remains unverified and what is still pending, and withhold any success claim when the artifact is stale, missing or unchanged.
 
+## If your environment provides other tools
+
+- Use your environment's connector and skill search, when it provides them, to find related tools.
+
+- If nothing here fits, look on the web for a maintained API or MCP server for the service, or build a small custom connector.
 
 ## Alternatives for better results
 
