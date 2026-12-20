@@ -1,0 +1,3 @@
+# Ledger Cross-Check
+
+Status: in use in the author's article pipeline. `ledger_cross_check.py` reads the run table in a `LEDGER.md` (date / slug / status rows) and checks it against the dated article folders (`YYYY-MM-DD-<slug>/`): folder presence, the required files (`FACT_PACK.md`, `ARTICLE_DRAFT.md`, `QA_NOTES.md`), and the slug appearing in the draft, in both directions. It prints match and mismatch counts and exits 1 when anything disagrees. It exists so that records kept as one canonical ledger can later be verified against the artifacts on disk by a small script, instead of a human rereading everything.
