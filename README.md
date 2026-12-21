@@ -16,8 +16,13 @@ This repository collects the reusable parts of that setup. Client work, credenti
 | [viral-post-fact-check](tools/viral-post-fact-check/) | Check viral claims against primary sources; evidence, accuracy, fit scored apart | In use |
 | [case-state-checker](tools/case-state-checker/) | Validate Markdown case state so AI judgments never masquerade as facts | In use |
 | [agent-report-hook](tools/agent-report-hook/) | Extract the final report from an agent transcript into dated files | In use |
+| [ledger-cross-check](tools/ledger-cross-check/) | Cross-check a canonical run ledger against the dated artifact folders on disk, in both directions | In use |
+| [token-efficient-monitoring](tools/token-efficient-monitoring/) | Audit and redesign recurring AI checks so small mechanical detectors wake the model only when something changed | In use |
+| [video-director-prompt](tools/video-director-prompt/) | Turn a one-line video idea into a production-ready video-generation prompt with a director's checklist | In use |
+| [copy-ready-handoff](tools/copy-ready-handoff/) | Hand work back as one complete copyable block, merging every unsent point, in the exact final form requested | In use |
+| [canonical-profile-drafting](tools/canonical-profile-drafting/) | Draft a resume or professional profile from one canonical career record, with coverage checks | In use |
 
-Planned work is listed as planned in [ROADMAP.md](ROADMAP.md), nothing more. One item there is in development: replacing scheduled AI patrols with small Python change detectors, so the AI wakes only when something actually changed. It is not finished, and no savings are claimed until they are measured.
+Planned work is listed as planned in [ROADMAP.md](ROADMAP.md), nothing more.
 
 ## Why this exists
 
